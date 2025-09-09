@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>About Us - E-BOOK</title>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+        <link rel="stylesheet" href="style.css">
+        <script defer src="about.js"></script>
+        <body>
+            <header>
+                <div class="logo"><img src="ebook.svg" alt="logo">
+                </div>
+                <nav>
+
+                    <ul>
+                        <li><a href="index.html">Home</a> </li>
+                        <li class="nav-categories">
+                            <a href="catagories.html">Catagories</a>
+                            <ul class="dropdown">
+                                <li><a href="#">All</a></li>
+                                <li><a href="#">Art &amp; photography</a></li>
+                                <li><a href="#">Biographies</a></li>
+                                <li><a href="#">Cookbooks</a></li>
+                                <li><a href="#">Business &amp; money</a></li>
+                                <li><a href="#">Accessories</a></li>
+                                <li><a href="#">Comics</a></li>
+                                <li><a href="#">Children’s book</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="shop.html">shop</a></li>
+                        <li><a href="about.html">About us</a></li>
+
+                    </ul>
+
+                </nav>
+                <i class="fa-solid fa-cart-plus" id="cartIcon" tabindex="0"> add
+                    to card</i>
+                <span class="header-actions">
+                    <select class="language-switcher">
+                        <option value="en" selected>English</option>
+                        <option value="de">German</option>
+                    </select>
+                    <button class="sign-in-btn" id="signInBtn">Sign In</button>
+                </span>
+                <div id="sidebar" class="sidebar">
+                    <button class="close-btn" id="closeSidebar">&times;</button>
+                    <h2>Your Basket</h2>
+                    <div class="sidebar-content">
+                        <p>No items in basket.</p><br>
+                        <button class="buy-now">Buy now</button>
+                    </div>
+                </div>
+                <div id="signInModal" class="modal">
+                    <div class="modal-content">
+                        <span class="close" id="closeModal">&times;</span>
+                        <h2>Sign In</h2>
+                        <button class="modal-sign-btn">Sign in with
+                            Email</button>
+                        <button class="modal-sign-btn">Sign in with
+                            Google</button>
+                        <button class="modal-sign-btn">Sign in with
+                            Facebook</button>
+                    </div>
+                </div>
+
+            </header>
+
+            <section class="header-one">
+                <p class="book">All your favourite Books in One Place <i
+                        class="fa-solid fa-book"></i>
+                    <span><h1> About US
+                            <div
+                                class="lighting"><span>e</span><span>B</span><span>O</span><span>O</span><span>K</span></div></h1></span></p>
+
+            </section>
+            <main class="about-main">
+
+                <section class="about-content">
+                    <h2>Our Mission</h2>
+                    <p>We aim to make reading accessible, affordable, and
+                        enjoyable
+                        for everyone. Our platform brings together a vast
+                        collection
+                        of eBooks from all genres, making it easy for you to
+                        discover your next favorite read.</p>
+                    <h2>Why Choose Us?</h2>
+                    <ul>
+                        <li>Thousands of bestselling eBooks</li>
+                        <li>Easy-to-use search and filter options</li>
+                        <li>Secure and fast checkout</li>
+                        <li>Personalized recommendations</li>
+                        <li>24/7 customer support</li>
+                    </ul>
+                    <h2>Meet the Team</h2>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <img src="mypic.jpeg" alt="Team Member 1">
+                            <h3>Hashmatullah Armani</h3>
+                            <p>Founder & Lead Developer</p>
+                        </div>
+                        <div class="team-member">
+                            <img src="second.jpg" alt="Team Member 2">
+                            <h3>Hussain Alflij</h3>
+                            <p>UI/UX Designer</p>
+                        </div>
+                        <div class="team-member">
+                            <img src="third.jpg" alt="Team Member 3">
+                            <h3>John Smith</h3>
+                            <p>Marketing Specialist</p>
+                        </div>
+                    </div>
+                </section>
+            </main>
+            <footer>
+                <p>@copyrights, All Rights Reserved. | Created By Hashmatullah
+                    Armani , August 2025</p>
+            </footer>
+        </body>
+    </html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+        <link rel="stylesheet" href="style.css">
+        <script defer src="main.js"></script>
+        <title>E-BOOK</title>
+    </head>
+    <body>
+        <header>
+            <div class="logo"><img src="ebook.svg" alt="logo">
+            </div>
+            <nav>
+
+                <ul>
+                    <li><a href="index.html">Home</a> </li>
+                    <li class="nav-categories">
+                        <a href="catagories.html">Catagories</a>
+                        <ul class="dropdown">
+                            <li><a href="#">All</a></li>
+                            <li><a href="#">Art &amp; photography</a></li>
+                            <li><a href="#">Biographies</a></li>
+                            <li><a href="#">Cookbooks</a></li>
+                            <li><a href="#">Business &amp; money</a></li>
+                            <li><a href="#">Accessories</a></li>
+                            <li><a href="#">Comics</a></li>
+                            <li><a href="#">Children’s book</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="shop.html">shop</a></li>
+                    <li><a href="about.html">About us</a></li>
+
+                </ul>
+
+            </nav>
+            <i class="fa-solid fa-cart-plus" id="cartIcon" tabindex="0"> add
+                to card</i>
+            <span class="header-actions">
+                <select class="language-switcher">
+                    <option value="en" selected>English</option>
+                    <option value="de">German</option>
+                </select>
+                <button class="sign-in-btn" id="signInBtn">Sign In</button>
+            </span>
+            <div id="sidebar" class="sidebar">
+                <button class="close-btn" id="closeSidebar">&times;</button>
+                <h2>Your Basket</h2>
+                <div class="sidebar-content">
+                    <p>No items in basket.</p><br>
+                    <button class="buy-now">Buy now</button>
+                </div>
+            </div>
+            <div id="signInModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" id="closeModal">&times;</span>
+                    <h2>Sign In</h2>
+                    <button class="modal-sign-btn">Sign in with
+                        Email</button>
+                    <button class="modal-sign-btn">Sign in with
+                        Google</button>
+                    <button class="modal-sign-btn">Sign in with
+                        Facebook</button>
+                </div>
+            </div>
+
+        </header>
+
+        <section class="header-one">
+            <p class="book">All your favourite Books in One Place <i
+                    class="fa-solid fa-book"></i>
+                <span><h1> Welcome to the Largest Digital Library of Bestselling
+                        <div
+                            class="lighting"><span>e</span><span>B</span><span>O</span><span>O</span><span>K</span></div></h1></span></p>
+
+        </section>
+        <div class="forms">
+            <form class="search-box" action="/search" method="GET">
+                <input type="search" name="q"
+                    placeholder="Search your favorite books">
+                <button type="submit"><i class="fas fa-search"></i></button>
+
+            </form></div>
+
+        <div class="slideshow-outer">
+            <div class="slideshow-container">
+
+                <div class="slide">
+                    <img src="First.jpg"
+                        alt="Hero 1">
+                </div>
+
+                <div class="slide">
+                    <img src="second.jpg"
+                        alt="Hero 2">
+                </div>
+
+                <div class="slide">
+                    <img src="third.jpg"
+                        alt="Hero 3">
+                </div>
+                <div class="slide">
+                    <img src="six.jpg"
+                        alt="Hero 4">
+                </div>
+
+                <button class="prev" onclick="plusSlides(-1)">❮</button>
+                <button class="next" onclick="plusSlides(1)">❯</button>
+
+                <div class="dots">
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                </div>
+            </div>
+        </div>
+
+        <section class="cards">
+            <div class="free-shipping">
+                <i class="fas fa-truck"></i>
+                <h2>Free shipping </h2>
+                <p>for order over 300€</p>
+            </div>
+            <div class="exchange-offer">
+                <i class="fa-solid fa-arrows-rotate"></i>
+                <h2>Exchange Offers</h2>
+                <p>Book Exchange policies</p>
+            </div>
+
+            <div class="subscription">
+                <i class="fa-solid fa-bell"></i>
+                <h2>My Subscriptions</h2>
+                <p>Access Exclusive Books</p>
+            </div>
+            <div class="help">
+                <i class="fa-solid fa-circle-info"></i>
+                <h2>Help and Support</h2>
+                <p>Contact our Team 24/7</p>
+            </div>
+        </section>
+
+        <div class="follow-us">
+            <a href="https://www.Instagram.com" target="_blank"
+                class="button">
+                <div class="icon-box"><i class="fab fa-instagram"></i></div>
+                Follow us On Instagram
+
+            </a>
+            <a href="https://www.tiktok.com" target="_blank" class="button">
+                <div class="icon-box">
+                    <i class="fab fa-tiktok"></i>
+                </div>
+                Follow us on TikTok
+
+            </a>
+
+            <a href="https://www.LinkedIn.com" target="_blank"
+                class="button">
+                <div class="icon-box"><i
+                        class="fab fa-linkedin-in"></i></div>
+                Follow Us on LinkedIn
+            </a>
+
+            <a href="https://www.Facebook.com" target="_blank"
+                class="button">
+                <div class="icon-box"><i
+                        class="fa-brands fa-facebook"></i></div>
+                Follow us on Facebook
+            </a>
+        </div>
+        <section class="social">
+
+            <div class="Newsletter">
+                <h3 class="h3">Sign Up For Our Newsletter</h3>
+                <form class="form-box">
+                    <div class="input-group">
+                        <input type="text" placeholder="First Name" required>
+                        <i class="fas fa-user"></i>
+
+                    </div>
+                    <div class="input-group">
+                        <input type="text" placeholder="Last Name" required>
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="Your Email" required>
+                        <i class="fas fa-envelope"></i>
+
+                        <button type="submit">Submit</button>
+
+                    </div>
+                    <p class="private-policy"> By Submitting the above form I
+                        gave
+                        my consent to recieve news, special offer and other
+                        informations. I am 16 years old or older for more
+                        information please check our <a href="#">Private
+                            Policy</a><hr>
+                    </p>
+
+                </form>
+
+            </div>
+
+            <footer>
+                <p>
+                    @copyrights, All Rights Reserved. | Created By
+
+                    Hashmatullah Armani , August 2025
+                </p>
+            </footer>
+        </section>
+
+    </body>
+</html>
